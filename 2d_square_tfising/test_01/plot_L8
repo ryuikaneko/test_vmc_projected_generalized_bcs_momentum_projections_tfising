@@ -1,0 +1,16 @@
+ene=-207.1424
+lines=1000
+set datafile separator ","
+set key autotitle columnhead
+set grid
+p \
+"< cat ./work/ohtaka_L8_G3.04438_*/stage1_none/history.csv" u 1:2, \
+"< cat ./work/ohtaka_L8_G3.04438_*/stage2_full/history.csv" u ($1+lines):2, \
+ene
+pause -1
+
+set log y
+p \
+"< cat ./work/ohtaka_L8_G3.04438_*/stage1_none/history.csv" u 1:4, \
+"< cat ./work/ohtaka_L8_G3.04438_*/stage2_full/history.csv" u ($1+lines):4
+pause -1

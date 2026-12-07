@@ -1,0 +1,40 @@
+2D TFIM two-stage VMC summary
+L 4
+J 1.0
+Gamma 3.04438
+Nodes 8
+MPI_ranks 1024
+
+[stage1_none]
+L 4
+N 16
+P 97
+fixed_index 73
+projection none
+parity even_N_down
+J 1
+Gamma 3.0443799999999999
+E -52.011697891031474
+Eerr 0.0029725913949274771
+variance 1.1584557327656804
+variance_per_site 0.072403483297855023
+acceptance 0.097473784556720691
+rank4_fallbacks_local 0
+rcond_tol 1e-08
+
+[stage2_full]
+L 4
+N 16
+P 97
+fixed_index 73
+projection full
+parity even_N_down
+J 1
+Gamma 3.0443799999999999
+E -52.060796503773659
+Eerr 0.00069017269438670977
+variance 0.12489624907979431
+variance_per_site 0.0078060155674871444
+acceptance 0.089242643511818626
+rank4_fallbacks_local 0
+rcond_tol 1e-08

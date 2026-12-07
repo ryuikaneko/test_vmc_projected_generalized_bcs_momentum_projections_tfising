@@ -1,0 +1,7 @@
+#make PROFILE=mac EIGEN=$HOME/Documents/eigen/eigen-5.0.1
+#./projected_vmc_2d_tfising_mpi --self-test
+
+module purge
+module load gcc/10.1.0 openmpi/4.0.4-gcc-10.1.0
+make PROFILE=ohtaka-gcc EIGEN=$HOME/local/include/eigen-5.0.1
+./projected_vmc_2d_tfising_mpi --self-test

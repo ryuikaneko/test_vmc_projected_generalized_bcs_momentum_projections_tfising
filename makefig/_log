@@ -1,0 +1,18 @@
+Repository root: /Users/rk/Dropbox/MyWork/work/FY2026/tex/MEMO_kaneko_vmc_2d_tfising_chatgpt/github/test_vmc_projected_generalized_bcs_momentum_projections_tfising/2d_square_tfising
+Output directory: /Users/rk/Dropbox/MyWork/work/FY2026/tex/MEMO_kaneko_vmc_2d_tfising_chatgpt/github/test_vmc_projected_generalized_bcs_momentum_projections_tfising/makefig/vmc_tfising_size_scaling
+
+ L          ansatz       source           E  energy_per_site  variance_per_site  vscore_est  iter_last
+ 4 Full projection      summary  -52.060797        -3.253800           0.007806    0.000737        NaN
+ 6 Full projection history_last -116.605516        -3.239042           0.021079    0.002009      253.0
+ 8 Full projection history_last -206.494768        -3.226481           0.141269    0.013570       19.0
+ 4   No projection      summary  -52.011698        -3.250731           0.072403    0.006852        NaN
+ 6   No projection      summary -116.298822        -3.230523           0.171803    0.016462        NaN
+ 8   No projection      summary -206.321524        -3.223774           0.199625    0.019208        NaN
+
+Generated:
+  /Users/rk/Dropbox/MyWork/work/FY2026/tex/MEMO_kaneko_vmc_2d_tfising_chatgpt/github/test_vmc_projected_generalized_bcs_momentum_projections_tfising/makefig/vmc_tfising_size_scaling/selected_tfising.csv
+  /Users/rk/Dropbox/MyWork/work/FY2026/tex/MEMO_kaneko_vmc_2d_tfising_chatgpt/github/test_vmc_projected_generalized_bcs_momentum_projections_tfising/makefig/vmc_tfising_size_scaling/energy_fit_results.csv
+  /Users/rk/Dropbox/MyWork/work/FY2026/tex/MEMO_kaneko_vmc_2d_tfising_chatgpt/github/test_vmc_projected_generalized_bcs_momentum_projections_tfising/makefig/vmc_tfising_size_scaling/energy_vs_L_2d.png
+  /Users/rk/Dropbox/MyWork/work/FY2026/tex/MEMO_kaneko_vmc_2d_tfising_chatgpt/github/test_vmc_projected_generalized_bcs_momentum_projections_tfising/makefig/vmc_tfising_size_scaling/finite_size_fit_2d.png
+  /Users/rk/Dropbox/MyWork/work/FY2026/tex/MEMO_kaneko_vmc_2d_tfising_chatgpt/github/test_vmc_projected_generalized_bcs_momentum_projections_tfising/makefig/vmc_tfising_size_scaling/vscore_vs_L_2d.png
+  /Users/rk/Dropbox/MyWork/work/FY2026/tex/MEMO_kaneko_vmc_2d_tfising_chatgpt/github/test_vmc_projected_generalized_bcs_momentum_projections_tfising/makefig/vmc_tfising_size_scaling/vscore_vs_invL3_2d.png

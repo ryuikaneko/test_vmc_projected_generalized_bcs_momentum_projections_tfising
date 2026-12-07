@@ -1,0 +1,15 @@
+L 4
+N 16
+P 97
+fixed_index 73
+projection none
+parity even_N_down
+J 1
+Gamma 3.0443799999999999
+E -52.011697891031474
+Eerr 0.0029725913949274771
+variance 1.1584557327656804
+variance_per_site 0.072403483297855023
+acceptance 0.097473784556720691
+rank4_fallbacks_local 0
+rcond_tol 1e-08
